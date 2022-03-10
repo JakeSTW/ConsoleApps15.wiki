@@ -88,5 +88,5 @@ For the advanced features there should be 6 unit tests and the screen shot below
 1. Adding a web-front for the application could help the app be more user friendly.
 2. The app cannot convert all measurements so this limits the app
 3. Cannot display error message so may confuse user
-4. 
+4. Does not have a mobile version so is not accessible to everyone
 5. Improvement, Extension or limitation
