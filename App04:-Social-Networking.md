@@ -27,7 +27,7 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+*https://github.com/JakeSTW/ConsoleApps15/blob/master/App04%20UML%20diagram.png*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
