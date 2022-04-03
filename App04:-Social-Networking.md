@@ -37,9 +37,9 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Cannot visually get up the images but displays text.
+2. Cannot output audio so mp3's cannot be posted
+3. Mp4's cannot be posted so this limits the amount of content to be posted. 
+4. Posts cannot be saved so all the posts will only be there until the program has halted
+5. Does not have likes or dislikes so there's no way of showing feedback
 
