@@ -16,6 +16,8 @@ or
 # General Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
+The repository for APP05MonoGame (https://github.com/JakeSTW/App05MonoGame)
+
 The game must contain the following basic general features
 ## Basic Features
 1. The player can move a character around the screen to accomplish some objective.
