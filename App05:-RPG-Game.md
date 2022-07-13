@@ -39,7 +39,11 @@ The game must contain the following basic general features
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 # Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+* Run game-It will load the game and the player will be shown a screen.
+* Select from the menu- The player will be shown a menu and two buttons to load two different games.
+* Load Game "Coins"- This loads the game named coins, it will load the attributes to the game, it will load background music, background image and sprites.
+* Load Sprite- loading the sprites will load a player and an enemy that walks around, if touched the player will freeze and not be able to move.
+
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
