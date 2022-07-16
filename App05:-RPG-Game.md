@@ -43,6 +43,8 @@ The game must contain the following basic general features
 * Select from the menu- The player will be shown a menu and two buttons to load two different games.
 * Load Game "Coins"- This loads the game named coins, it will load the attributes to the game, it will load background music, background image and sprites.
 * Load Sprite- loading the sprites will load a player and an enemy that walks around, if touched the player will freeze and not be able to move.
+* Load background image- The game will load up with a background.
+* Load background music- Once the game is loaded, background music will play.
 
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
