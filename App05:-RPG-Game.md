@@ -42,6 +42,8 @@ The game must contain the following basic general features
 * Run game-It will load the game and the player will be shown a screen.
 * Select from the menu- The player will be shown a menu and two buttons to load two different games.
 * Load Game "Coins"- This loads the game named coins, it will load the attributes to the game, it will load background music, background image and sprites.
+* Quit game- Press the esc key.
+* Pause game- There is a button in the bottom left that will freeze the game.
 * Load Sprite- loading the sprites will load a player and an enemy that walks around, if touched the player will freeze and not be able to move.
 * Load background image- The game will load up with a background.
 * Load background music- Once the game is loaded, background music will play.
