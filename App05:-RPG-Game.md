@@ -48,6 +48,13 @@ The game must contain the following basic general features
 * Load background image- The game will load up with a background.
 * Load background music- Once the game is loaded, background music will play.
 
+* Load game "Asteroids"- This loads a different game named "Asteroids", it will load the background image and music. it will also load in the sprites.
+* Pause game- There is a button bottom right to pause the game.
+* Quit game- Press esc to quit out the game.
+* Load sprite- Loading the sprites will load up the player and the enemy, the player can move around to avoid the incoming asteroid.
+* 
+
+
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
