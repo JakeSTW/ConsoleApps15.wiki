@@ -52,7 +52,8 @@ The game must contain the following basic general features
 * Pause game- There is a button bottom right to pause the game.
 * Quit game- Press esc to quit out the game.
 * Load sprite- Loading the sprites will load up the player and the enemy, the player can move around to avoid the incoming asteroid.
-* 
+* Load background image- The game will load up with a background.
+* Load background music- Once the game is loaded, background music will play.
 
 
 # Game Class Diagram (10 marks)
