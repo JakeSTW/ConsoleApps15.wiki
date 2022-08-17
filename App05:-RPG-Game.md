@@ -61,8 +61,9 @@ The game must contain the following basic general features
 # Game Class Diagram (10 marks)
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+## Game Menu
+!(https://github.com/JakeSTW/ConsoleApps15/blob/master/Game%20Menu.png)
+## Start of Coin game
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
