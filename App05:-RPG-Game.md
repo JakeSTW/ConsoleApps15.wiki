@@ -70,8 +70,8 @@ The game must contain the following basic general features
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. Game could be more difficult with more enemies to avoid/combat.
+2. Game could have a timer, this would make the game time restricted and add even more difficulty.
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
