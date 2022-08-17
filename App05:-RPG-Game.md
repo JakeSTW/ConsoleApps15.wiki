@@ -62,7 +62,7 @@ The game must contain the following basic general features
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
 ## Game Menu
-!(https://github.com/JakeSTW/ConsoleApps15/blob/master/Game%20Menu.png)
+![Menu](https://github.com/JakeSTW/ConsoleApps15/blob/master/Game%20Menu.png)
 ## Start of Coin game
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
