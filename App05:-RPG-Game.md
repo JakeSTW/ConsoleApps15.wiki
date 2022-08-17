@@ -66,6 +66,7 @@ The game must contain the following basic general features
 ## Start of Coin game
 ![Start](https://github.com/JakeSTW/ConsoleApps15/blob/master/Start%20of%20coin%20game.png)
 ## Failed Game
+![Fail](https://github.com/JakeSTW/ConsoleApps15/blob/master/Failed%20coin%20game%20.png)
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
