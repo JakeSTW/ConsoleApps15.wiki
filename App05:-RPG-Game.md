@@ -55,12 +55,12 @@ The game must contain the following basic general features
 * Load background image- The game will load up with a background.
 * Load background music- Once the game is loaded, background music will play.
 
-
 # Game Class Diagram (10 marks)
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
 # Game Class Diagram (10 marks)
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
+## Screen Shots (16 Marks)
 ## Game Menu
 ![Menu](https://github.com/JakeSTW/ConsoleApps15/blob/master/Game%20Menu.png)
 ## Start of Coin game
@@ -69,8 +69,13 @@ The game must contain the following basic general features
 ![Fail](https://github.com/JakeSTW/ConsoleApps15/blob/master/Failed%20coin%20game%20.png)
 ## Win Coin Game
 ![Win](https://github.com/JakeSTW/ConsoleApps15/blob/master/Win%20coin%20game.png)
-## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+## Start of Asteroid Game
+![Start](https://github.com/JakeSTW/ConsoleApps15/blob/master/Start%20of%20Asteroid%20game.png)
+## Failed Asteroid
+![Failed](https://github.com/JakeSTW/ConsoleApps15/blob/master/Losing%20asteroid%20game.mp4)
+## Win Coin Game
+![Win](https://github.com/JakeSTW/ConsoleApps15/blob/master/Win%20Asteroid%20game.png)
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 You must download the video to view it.
 ## Winning and losing of coin game
