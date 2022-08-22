@@ -72,8 +72,12 @@ The game must contain the following basic general features
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
+## Winning and losing of coin game
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
+## Winning and losing of Asteroid game
+**
+**
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Game could be more difficult with more enemies to avoid/combat.
