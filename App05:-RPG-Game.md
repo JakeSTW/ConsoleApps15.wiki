@@ -88,6 +88,6 @@ You must download the video to view it.
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Game could be more difficult with more enemies to avoid/combat.
 2. Game could have a timer, this would make the game time restricted and add even more difficulty.
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. The game could have levels so the player could have more engagement and difficulty. 
+4. Having an accessibility option would allow for more players to play the two games. 
+5. The game not having a pause menu could cause confusion.
