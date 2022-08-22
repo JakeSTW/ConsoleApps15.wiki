@@ -72,6 +72,7 @@ The game must contain the following basic general features
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ## Game Walkthrough (46 Marks awarded in Testing)
+You must download the video to view it.
 ## Winning and losing of coin game
 *https://github.com/JakeSTW/ConsoleApps15/blob/master/Winning%20coin%20game.mp4*
 *https://github.com/JakeSTW/ConsoleApps15/blob/master/Losing%20coin%20game.mp4*
