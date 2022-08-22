@@ -72,7 +72,7 @@ The game must contain the following basic general features
 ## Start of Asteroid Game
 ![Start](https://github.com/JakeSTW/ConsoleApps15/blob/master/Start%20of%20Asteroid%20game.png)
 ## Failed Asteroid
-![Failed](https://github.com/JakeSTW/ConsoleApps15/blob/master/Losing%20asteroid%20game.mp4)
+![Failed](https://github.com/JakeSTW/ConsoleApps15/blob/master/Failed%20Asteroid%20Game.png)
 ## Win Coin Game
 ![Win](https://github.com/JakeSTW/ConsoleApps15/blob/master/Win%20Asteroid%20game.png)
 
